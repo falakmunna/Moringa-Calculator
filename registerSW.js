@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/moringa-yield-app/sw.js', { scope: '/moringa-yield-app/' })})}
